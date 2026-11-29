@@ -1,7 +1,7 @@
 {
-  "index_version": "73dae87cb25b",
+  "index_version": "372015118f7f",
   "model": "sentence-transformers/all-MiniLM-L6-v2",
-  "chunk_count": 209,
+  "chunk_count": 210,
   "reports": [
     {
       "label": "bm25",
