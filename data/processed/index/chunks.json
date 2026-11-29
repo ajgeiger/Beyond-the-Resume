@@ -603,16 +603,16 @@
     "chunk_id": "how-i-got-started-002",
     "source": "How I got started",
     "section": "How I got started > An open door at rit",
-    "text": "I came to Rochester Institute of Technology as a dual major in electrical engineering and computer science, and I signed up for an elective called AI Explorations back when \"data science\" was a name few people had heard. I still remember the first day. It was like that moment in the movies when someone walks into the room and everything else goes quiet. Search algorithms, constraint satisfaction, Markov decision processes, neural networks: I was hooked.",
-    "token_count": 89,
+    "text": "I came to Rochester Institute of Technology as a dual major in electrical engineering and computer science, and I signed up for an elective called AI Explorations back when \"data science\" was a name few people had heard. I still remember the first day. It was like that moment in the movies when someone walks into the room and everything else goes quiet. The math just clicked for me, sparking a passion that shaped who I wanted to become. From search algorithms to neural networks, I was hooked.",
+    "token_count": 101,
     "position": 75
   },
   {
     "chunk_id": "how-i-got-started-003",
     "source": "How I got started",
     "section": "How I got started > An open door at rit",
-    "text": "AI was an exciting field just getting off the ground, and I knew I wanted to be on the ground floor. So I knocked on my professor's door and said so. He could have pointed me to the course catalog. Instead he took me under his wing and helped me design a program of my own: linear optimization, stochastics, game theory, econometrics, and more. I graduated in 2018 with a B.S. in Data Science, and as far as I know, I was the first data scientist to graduate from RIT.",
-    "token_count": 115,
+    "text": "AI was an exciting field just getting off the ground, and I knew I wanted to be on the ground floor. So I knocked on my professor's door and said so. He could have pointed me to the course catalog. Instead he took me under his wing and helped me design a program ahead of its time: linear optimization, stochastics, game theory, econometrics, and more. I graduated in 2018 with a B.S. in Data Science, and as far as I know, I was the first data scientist to graduate from RIT.",
+    "token_count": 116,
     "position": 76
   },
   {
@@ -659,8 +659,8 @@
     "chunk_id": "how-i-got-started-009",
     "source": "How I got started",
     "section": "How I got started > Playing in a bigger league",
-    "text": "After graduation, Soleo offered me a full-time role. It was a great opportunity, but Soleo and GHD went head-to-head, and GHD won because it paid a lot more. By then I had learned that showing up is half the game. That year I showed up and made it happen, and I brought the same effort, time, and passion with me to GHD.",
-    "token_count": 83,
+    "text": "After graduation, Soleo offered me a full-time role. It was a great opportunity, but Soleo and GHD went head-to-head, and GHD won because it paid a lot more. Just like that, the next chapter began.",
+    "token_count": 52,
     "position": 82
   },
   {

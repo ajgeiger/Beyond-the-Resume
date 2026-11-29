@@ -1,7 +1,7 @@
 {
-  "index_version": "65e5652d082a",
-  "fingerprint": "65e5652d082ac2119255842285a3981e067370f2a89d614e22427bf10bfe7c74",
-  "documents_hash": "b5ff51861bc431d9b851f26c0fd408eb68e12bd077e7bbe9c929d1659856446d",
+  "index_version": "8304c1662090",
+  "fingerprint": "8304c16620907e575cd9f707416f93588f2141b1a90db1b23b06fcd7d884a19f",
+  "documents_hash": "1706e0bc5fbb75ba58db910dd5dd351d877995577ae2808aea340c0500ac2014",
   "documents": [
     {
       "name": "Resume",
@@ -56,7 +56,7 @@
     {
       "name": "How I got started",
       "path": "portfolio_site_about_copy.py",
-      "sha256": "8c95676cab4856e907fa05fb2e988d860878dc776f0279d3fdb89b9433710343"
+      "sha256": "a798e596de000f9d750a36fe69761d562ead23156bae8cad325d75371cd417ba"
     },
     {
       "name": "Portfolio site README",
@@ -99,7 +99,7 @@
   },
   "chunk_count": 210,
   "pipeline_version": "5",
-  "built_at": "2026-11-29T15:51:58Z",
+  "built_at": "2026-11-29T16:15:29Z",
   "source_counts": {
     "Resume": 22,
     "Portfolio site about section": 2,
