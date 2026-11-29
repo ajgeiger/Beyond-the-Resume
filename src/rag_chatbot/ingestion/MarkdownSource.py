@@ -10,12 +10,13 @@ class MarkdownSource(AbstractSource):
     """Split a README at its headings and keep only readable prose.
 
     Each section is titled with its heading path below the top level title.
-    A skipped heading skips everything nested under it. Code blocks, images
-    and table separators are dropped, links keep their text, and table rows
-    become plain sentences.
+    A skipped heading skips everything nested under it. HTML comments, code
+    blocks, images and table separators are dropped, links keep their text,
+    and table rows become plain sentences.
     """
 
     HEADING = re.compile(r"^(#{1,6})\s+(.*)$")
+    COMMENT = re.compile(r"<!--.*?-->", re.DOTALL)
 
     def __init__(self, path, name: str, skipped_sections: tuple[str, ...] = ()):
         super().__init__(path, name)
@@ -40,7 +41,8 @@ class MarkdownSource(AbstractSource):
                 sections.append(Section(self.name, self.title_for(headings), tuple(paragraphs)))
             paragraphs.clear()
 
-        for raw_line in self.path.read_text(encoding="utf-8").splitlines():
+        body = self.COMMENT.sub("", self.path.read_text(encoding="utf-8"))
+        for raw_line in body.splitlines():
             if raw_line.strip().startswith("```"):
                 in_code = not in_code
                 continue
