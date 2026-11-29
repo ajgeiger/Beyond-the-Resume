@@ -48,6 +48,10 @@ The Natural Gas Price Forecast is a production forecast of front-month natural g
 
 The resume page shows Alex's full resume, including his role as Lead Applied AI Scientist at Signature Aviation, earlier roles, and his Master of Science in Applied Data Science from Syracuse University.
 
+## About
+
+The About Me page tells how data science found Alex Geiger. It covers an AI Explorations elective at the Rochester Institute of Technology, a custom Data Science program he designed, early roles in Rochester, a long commute to GHD in Buffalo, a year at VyStar Credit Union in Jacksonville, a return to GHD, and his work today at Signature Aviation.
+
 ## Ask
 
 The Ask page is a question box about Alex's projects and experience. Answers are grounded in his resume, this site and his project write ups, and the chatbot does not make up details. Visitors can ask about his work, the projects on the site, how he works, and what he would bring to a team.

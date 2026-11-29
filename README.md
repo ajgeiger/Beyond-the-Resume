@@ -24,10 +24,10 @@ Building the index (`make sources`, then `make index`):
 
 1. The source documents are copied into `data/raw` from my other repos:
    the resume PDF, the portfolio site's README, about copy, project write ups
-   and page copy, the Headline Radar and natural gas forecasting READMEs,
-   `docs/portfolio_site_pages.md`, and `docs/origin_story.md` (filled when
-   Alex provides his "how I got started" speech). `configs/sources.toml`
-   lists them in priority order.
+   and page copy (including the About Me origin story in AboutCopy.py), the
+   Headline Radar and natural gas forecasting READMEs, and
+   `docs/portfolio_site_pages.md`. `configs/sources.toml` lists them in
+   priority order.
 2. Each file type has its own reader. The PDF reader splits the resume by
    heading and by role, the Markdown reader splits by heading, and the Python
    reader keeps only the string literals that read like sentences. Sections
@@ -86,7 +86,7 @@ data/
   raw/                source documents, filled by `make sources`, not committed
   processed/index/    chunks.json, vectors.npy, manifest.json (committed)
 deploy/huggingface/   Space card for a Hugging Face Docker Space
-docs/                 architecture, deployment, site pages text, origin story hook, screenshots
+docs/                 architecture, deployment, site pages text, screenshots
 evaluation/           retrieval_eval.json (labeled questions) and results/
 scripts/              download_embedding_model.py, push_to_space.sh, smoke_test.py
 src/

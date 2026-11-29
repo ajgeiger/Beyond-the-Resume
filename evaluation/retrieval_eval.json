@@ -241,6 +241,27 @@
     ]
   },
   {
+    "question": "How did Alex get into data science?",
+    "expected_source": "How I got started",
+    "expected_sections": [
+      "How I got started"
+    ]
+  },
+  {
+    "question": "Did Alex design his own major at RIT?",
+    "expected_source": "How I got started",
+    "expected_sections": [
+      "How I got started"
+    ]
+  },
+  {
+    "question": "Tell me about Alex's early commute to Buffalo",
+    "expected_source": "How I got started",
+    "expected_sections": [
+      "How I got started"
+    ]
+  },
+  {
     "question": "What is his favorite pizza topping?",
     "expected_source": null,
     "expected_sections": []

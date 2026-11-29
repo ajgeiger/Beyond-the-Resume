@@ -1,17 +1,17 @@
 {
-  "index_version": "4b7340b54859",
+  "index_version": "12401ea96921",
   "model": "sentence-transformers/all-MiniLM-L6-v2",
-  "chunk_count": 191,
+  "chunk_count": 205,
   "reports": [
     {
       "label": "bm25",
-      "questions": 34,
+      "questions": 37,
       "recall_at_k": {
-        "1": 0.7059,
-        "3": 0.7941,
-        "5": 0.8529
+        "1": 0.6486,
+        "3": 0.7568,
+        "5": 0.8649
       },
-      "mrr": 0.7583,
+      "mrr": 0.718,
       "off_topic_questions": 5,
       "off_topic_empty": 0.6,
       "misses": [
@@ -24,13 +24,13 @@
     },
     {
       "label": "dense",
-      "questions": 34,
+      "questions": 37,
       "recall_at_k": {
-        "1": 0.6176,
-        "3": 0.7353,
-        "5": 0.7647
+        "1": 0.5676,
+        "3": 0.7568,
+        "5": 0.7838
       },
-      "mrr": 0.6789,
+      "mrr": 0.6644,
       "off_topic_questions": 5,
       "off_topic_empty": 0.8,
       "misses": [
@@ -46,16 +46,17 @@
     },
     {
       "label": "hybrid",
-      "questions": 34,
+      "questions": 37,
       "recall_at_k": {
-        "1": 0.6765,
-        "3": 0.8235,
-        "5": 0.9118
+        "1": 0.6216,
+        "3": 0.8108,
+        "5": 0.8919
       },
-      "mrr": 0.7657,
+      "mrr": 0.723,
       "off_topic_questions": 5,
       "off_topic_empty": 0.6,
       "misses": [
+        "What forecasting models has he put into production?",
         "Give me a short summary of his background.",
         "How are sentence embeddings pooled from the transformer output?",
         "How was the topic tree made balanced at the top level?"

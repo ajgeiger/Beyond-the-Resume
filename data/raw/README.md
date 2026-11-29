@@ -16,7 +16,7 @@ not committed. Only this README is tracked.
 | portfolio_site_cheese_copy.py | portfolio-site/config/CheeseCopy.py |
 | portfolio_site_search_copy.py | portfolio-site/config/SearchCopy.py |
 | portfolio_site_ask_copy.py | portfolio-site/config/AskCopy.py |
-| origin_story.md | rag-chatbot/docs/origin_story.md |
+| portfolio_site_about_copy.py | portfolio-site/config/AboutCopy.py |
 | portfolio_site_readme.md | portfolio-site/README.md |
 | headline_radar_readme.md | headline-radar/README.md |
 | natural_gas_forecast_readme.md | natural-gas-forecasting/README.md |
@@ -24,11 +24,9 @@ not committed. Only this README is tracked.
 | portfolio_site_projects.py | portfolio-site/pages/ProjectsPage.py |
 | portfolio_site_projects_registry.py | portfolio-site/portfolio/ProjectRegistry.py |
 
-`origin_story.md` is the hook for Alex's "how I got started" speech. Paste the
-text he provides under short headings in `docs/origin_story.md`, then rerun
-`make sources` and `make index`. The heading-aware chunker already splits a
-long narrative into passages of about 160 tokens, with a little overlap when
-a section has to be split. Leave the file empty of story text until then.
+The origin story is `portfolio_site_about_copy.py`, copied from
+`portfolio-site/config/AboutCopy.py`, the same text as the About Me page.
+After that file changes, rerun `make sources` and `make index`.
 
 The built index in `data/processed/index` is committed, so serving and
 deploying never need these files. Contact details are removed before

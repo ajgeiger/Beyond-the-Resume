@@ -1,7 +1,7 @@
 {
-  "index_version": "4b7340b54859",
-  "fingerprint": "4b7340b54859f563d0ec896009bd62b4c16b3c6ea932af0695ea443c10958dbc",
-  "documents_hash": "837e9bc1c32b30cae50df44bcdf3907d0a2111d400b9c9a3c1cb3448cb3e5122",
+  "index_version": "12401ea96921",
+  "fingerprint": "12401ea969211c3843d2b0a122e3bbdd9a88dc32fe01890baf732c8f1da7bc1c",
+  "documents_hash": "9c114de73f5b701ba2f5c2ecb42269caf3789f6575eab0a17fced4a0f61caa77",
   "documents": [
     {
       "name": "Resume",
@@ -21,7 +21,7 @@
     {
       "name": "Portfolio site pages",
       "path": "portfolio_site_pages.md",
-      "sha256": "201aad3fa427bb6614d91ec8fbb43f7575a486df3fa1e3446fd7cf2a7611c94f"
+      "sha256": "a70a35bce40c4b3cdffd6daea329b3c4abce90e83358fe2e5068d1b25c3f6a28"
     },
     {
       "name": "Beyond the Resume write up",
@@ -55,13 +55,13 @@
     },
     {
       "name": "How I got started",
-      "path": "origin_story.md",
-      "sha256": "852f73d182f5902e727084e7655b02dc0f84b0195aa79425d1b79ebda655c490"
+      "path": "portfolio_site_about_copy.py",
+      "sha256": "c44a09bbca4ccc8d01935f937e99ed574941d1aef0859c95ba2a84006aa6321c"
     },
     {
       "name": "Portfolio site README",
       "path": "portfolio_site_readme.md",
-      "sha256": "337c57cb0777445bd049bc0ccdf4661f56ec21e1003a1c7e73a67b530752023b"
+      "sha256": "df936a45f05698fc177edbb6bdd03da624aabe85092bd70d999f379f8d331781"
     },
     {
       "name": "Headline Radar README",
@@ -76,7 +76,7 @@
     {
       "name": "Portfolio site home page",
       "path": "portfolio_site_home.py",
-      "sha256": "6c4ce547c1b43e98d043c9252887b831e19a2832141402b3f94735afe21d5bf7"
+      "sha256": "d8c9e19e18c9da467c8f4966684c7481456b4e252dd85ba813cc030552a38632"
     },
     {
       "name": "Portfolio site projects page",
@@ -97,20 +97,21 @@
     "min_chunk_tokens": 8,
     "duplicate_overlap": 0.8
   },
-  "chunk_count": 191,
+  "chunk_count": 205,
   "pipeline_version": "5",
-  "built_at": "2026-11-29T13:39:36Z",
+  "built_at": "2026-11-29T13:50:32Z",
   "source_counts": {
     "Resume": 22,
     "Portfolio site about section": 2,
-    "Portfolio site pages": 13,
+    "Portfolio site pages": 14,
     "Beyond the Resume write up": 6,
     "Follow the Freight write up": 3,
     "Port Crew Scheduling write up": 6,
     "Find the Cheese write up": 6,
     "Search Algorithms write up": 12,
     "Ask page copy": 3,
-    "Portfolio site README": 58,
+    "How I got started": 12,
+    "Portfolio site README": 59,
     "Headline Radar README": 12,
     "Natural gas forecast README": 44,
     "Portfolio site home page": 1,
