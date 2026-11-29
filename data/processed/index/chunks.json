@@ -619,16 +619,16 @@
     "chunk_id": "how-i-got-started-004",
     "source": "How I got started",
     "section": "How I got started > From the court to factor models",
-    "text": "The summer of 2016 took me to Howe & Rusling, an investment firm in Rochester managing a little over $1 billion with a team of about 30 to 40 people. Its president had been my basketball coach. If he knew one thing about me, he knew I had hustle and grit, and could get the job done. He had watched me play defense, and defense carries over well to data: stay disciplined, do the unglamorous work, let nothing slip by.",
-    "token_count": 97,
+    "text": "The summer of 2016 took me to Howe & Rusling, an investment firm in Rochester managing a little over $1 billion with a team of about 30 to 40 people. Its president had been my basketball coach. If he knew one thing about me, he knew I had hustle and grit, and could get the job done. I worked under Kip Astheimer, the Vice President of Strategy & Research, building statistical factor models and pulling data through Bloomberg feeds and web scraping. I had \"significant operational freedom,\" in his words, and he later wrote that I completed the work \"diligently, accurately, and efficiently.\"",
+    "token_count": 126,
     "position": 77
   },
   {
     "chunk_id": "how-i-got-started-005",
     "source": "How I got started",
     "section": "How I got started > From the court to factor models",
-    "text": "I worked under Kip Astheimer, the Vice President of Strategy & Research, building statistical factor models and pulling data through Bloomberg feeds and web scraping. I had \"significant operational freedom,\" in his words, and he later wrote that I completed the work \"diligently, accurately, and efficiently.\" When the summer ended, I kept refining those models and checking in to share them. The firm ended up offering me a job. It was an incredible experience, and I knew I wanted more. The datasets were fairly small. The next step was to go bigger and think bigger.",
-    "token_count": 122,
+    "text": "By the end of the internship, I had gotten my feet wet in a field I knew was for me, and I was ready to think bigger and go bigger. The datasets were small. I wanted my hands on big data, real data. So when Howe & Rusling offered me a spot the following year, I did what everyone thought was crazy. I passed, hunkered down, and went back to the practice court to hone my skills.",
+    "token_count": 94,
     "position": 78
   },
   {

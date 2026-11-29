@@ -126,6 +126,18 @@ def test_python_reader_can_keep_only_named_assignments(tmp_path):
     assert sections[0].paragraphs == ("I built the MLOps framework for production models.",)
 
 
+def test_python_reader_keeps_paragraphs_that_end_with_a_closing_quote(tmp_path):
+    path = tmp_path / "about_copy.py"
+    path.write_text(
+        "STORY_PARAGRAPHS = (\n"
+        "    'He later wrote that I completed the work \"diligently, accurately, and efficiently.\"',\n"
+        ")\n",
+        encoding="utf-8",
+    )
+    paragraphs = PythonTextSource(path, "How I got started", ("STORY_PARAGRAPHS",)).sections()[0].paragraphs
+    assert paragraphs == ('He later wrote that I completed the work "diligently, accurately, and efficiently."',)
+
+
 def test_pdf_reader_titles_each_role_on_its_own(tmp_path, monkeypatch):
     source = PdfSource(tmp_path / "resume.pdf", "Resume")
     monkeypatch.setattr(

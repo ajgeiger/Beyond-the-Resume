@@ -1,5 +1,5 @@
 {
-  "index_version": "372015118f7f",
+  "index_version": "65e5652d082a",
   "model": "sentence-transformers/all-MiniLM-L6-v2",
   "chunk_count": 210,
   "reports": [
@@ -30,7 +30,7 @@
         "3": 0.7568,
         "5": 0.7838
       },
-      "mrr": 0.6644,
+      "mrr": 0.6599,
       "off_topic_questions": 5,
       "off_topic_empty": 0.8,
       "misses": [
