@@ -1,7 +1,7 @@
 {
-  "index_version": "289ecec270c6",
-  "fingerprint": "289ecec270c6f31959f9471e2e9282112f0545f2b0930543b69abced91e4b53d",
-  "documents_hash": "c7b2dab9d9c4713e9e5090a2c00987b59fde7d5affb07d35e9c863e48b1bd384",
+  "index_version": "65e5652d082a",
+  "fingerprint": "65e5652d082ac2119255842285a3981e067370f2a89d614e22427bf10bfe7c74",
+  "documents_hash": "b5ff51861bc431d9b851f26c0fd408eb68e12bd077e7bbe9c929d1659856446d",
   "documents": [
     {
       "name": "Resume",
@@ -9,19 +9,9 @@
       "sha256": "738ce33ecc8404cf9495d292c12b21f2ca1714460a122ceeaef4ac3b3851f567"
     },
     {
-      "name": "Portfolio site README",
-      "path": "portfolio_site_readme.md",
-      "sha256": "d006a1e9cb6434b086614ca949789708a8b95422c6864e858fbadd55eac2f0a9"
-    },
-    {
-      "name": "Headline Radar README",
-      "path": "headline_radar_readme.md",
-      "sha256": "ad928644a6b16044f2510a59fe961e200dd9f3bb169672927c1e84919536c4c7"
-    },
-    {
       "name": "Portfolio site profile",
       "path": "portfolio_site_profile.py",
-      "sha256": "65499074ec455c6bb85f92e45f4f36c17071347236c3569f94d273713b71ed4a"
+      "sha256": "9b2d613f9c037f38817a130e154f9ba62581e52c0f469e28d6c9a6f509006119"
     },
     {
       "name": "Portfolio site about section",
@@ -29,9 +19,64 @@
       "sha256": "21181638294277ddc0f34ad67a03657a91c5f8f426f637723f9227617fe22781"
     },
     {
+      "name": "Portfolio site pages",
+      "path": "portfolio_site_pages.md",
+      "sha256": "a70a35bce40c4b3cdffd6daea329b3c4abce90e83358fe2e5068d1b25c3f6a28"
+    },
+    {
+      "name": "Beyond the Resume write up",
+      "path": "portfolio_site_chatbot_copy.py",
+      "sha256": "7495d826b809801e8a68f387322c692e4a70b0aa8aa4174f5452ad47d5a16059"
+    },
+    {
+      "name": "Follow the Freight write up",
+      "path": "portfolio_site_port_copy.py",
+      "sha256": "d4401e508499858d88a5fe706638ad5dd4f3390492d865bffc93db2d474b16dc"
+    },
+    {
+      "name": "Port Crew Scheduling write up",
+      "path": "portfolio_site_crew_copy.py",
+      "sha256": "12f78fb85cc3822e13ef4265c1c2eed0ed7e96559896f46b12399f0f6873c7da"
+    },
+    {
+      "name": "Find the Cheese write up",
+      "path": "portfolio_site_cheese_copy.py",
+      "sha256": "391727d24ce4fe77adfb8783315412b5cc07c5acc28d0ac5d64c3fd3159c9970"
+    },
+    {
+      "name": "Search Algorithms write up",
+      "path": "portfolio_site_search_copy.py",
+      "sha256": "a860ef694260db00f6f1eee87c87aa1d3b96093f7a65884d2dc085a9539c3678"
+    },
+    {
+      "name": "Ask page copy",
+      "path": "portfolio_site_ask_copy.py",
+      "sha256": "4e900dd54a7ee766be56ce29bfd078476ff3918756d51b1bae090236d1205a2e"
+    },
+    {
+      "name": "How I got started",
+      "path": "portfolio_site_about_copy.py",
+      "sha256": "8c95676cab4856e907fa05fb2e988d860878dc776f0279d3fdb89b9433710343"
+    },
+    {
+      "name": "Portfolio site README",
+      "path": "portfolio_site_readme.md",
+      "sha256": "df936a45f05698fc177edbb6bdd03da624aabe85092bd70d999f379f8d331781"
+    },
+    {
+      "name": "Headline Radar README",
+      "path": "headline_radar_readme.md",
+      "sha256": "592b6b5d305f64aa211b3dbcb12f2cfc83c150cc0d6c8d365a0bfe8612851c31"
+    },
+    {
+      "name": "Natural gas forecast README",
+      "path": "natural_gas_forecast_readme.md",
+      "sha256": "0edf5c5cfd55b4299d6c2088ad7f016c77268c7d880ea270792dfc5156a29691"
+    },
+    {
       "name": "Portfolio site home page",
       "path": "portfolio_site_home.py",
-      "sha256": "6c4ce547c1b43e98d043c9252887b831e19a2832141402b3f94735afe21d5bf7"
+      "sha256": "d8c9e19e18c9da467c8f4966684c7481456b4e252dd85ba813cc030552a38632"
     },
     {
       "name": "Portfolio site projects page",
@@ -41,17 +86,7 @@
     {
       "name": "Portfolio site project write ups",
       "path": "portfolio_site_projects_registry.py",
-      "sha256": "639d6bfb9d8f16a8bc477966aa0487cc986afcf511390efe4372c9887e8b014f"
-    },
-    {
-      "name": "Portfolio site pages",
-      "path": "portfolio_site_pages.md",
-      "sha256": "e51cee812aeea172923c76ec91eb3c8237ee10f227dc4b76ea4f5ef5889d64dd"
-    },
-    {
-      "name": "Natural gas forecast README",
-      "path": "natural_gas_forecast_readme.md",
-      "sha256": "0edf5c5cfd55b4299d6c2088ad7f016c77268c7d880ea270792dfc5156a29691"
+      "sha256": "001fccc92b75ee9b536f0865c4e764860a2c1a5062d29195de03989417161b70"
     }
   ],
   "model_name": "sentence-transformers/all-MiniLM-L6-v2",
@@ -62,18 +97,25 @@
     "min_chunk_tokens": 8,
     "duplicate_overlap": 0.8
   },
-  "chunk_count": 119,
+  "chunk_count": 210,
   "pipeline_version": "5",
-  "built_at": "2026-11-22T14:06:51Z",
+  "built_at": "2026-11-29T15:51:58Z",
   "source_counts": {
     "Resume": 22,
-    "Portfolio site README": 28,
-    "Headline Radar README": 12,
     "Portfolio site about section": 2,
+    "Portfolio site pages": 14,
+    "Beyond the Resume write up": 6,
+    "Follow the Freight write up": 3,
+    "Port Crew Scheduling write up": 6,
+    "Find the Cheese write up": 6,
+    "Search Algorithms write up": 12,
+    "Ask page copy": 3,
+    "How I got started": 17,
+    "Portfolio site README": 59,
+    "Headline Radar README": 12,
+    "Natural gas forecast README": 44,
     "Portfolio site home page": 1,
     "Portfolio site projects page": 1,
-    "Portfolio site project write ups": 2,
-    "Portfolio site pages": 7,
-    "Natural gas forecast README": 44
+    "Portfolio site project write ups": 2
   }
 }

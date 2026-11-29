@@ -23,10 +23,11 @@ tool and the Render service are still called `rag-chatbot`.
 Building the index (`make sources`, then `make index`):
 
 1. The source documents are copied into `data/raw` from my other repos:
-   the resume PDF and its build script, the portfolio site's README, home,
-   projects and resume pages, the project write ups, the Headline Radar and
-   natural gas forecasting READMEs, and `docs/portfolio_site_pages.md`.
-   `configs/sources.toml` lists them in priority order.
+   the resume PDF, the portfolio site's README, about copy, project write ups
+   and page copy (including the About Me origin story in AboutCopy.py), the
+   Headline Radar and natural gas forecasting READMEs, and
+   `docs/portfolio_site_pages.md`. `configs/sources.toml` lists them in
+   priority order.
 2. Each file type has its own reader. The PDF reader splits the resume by
    heading and by role, the Markdown reader splits by heading, and the Python
    reader keeps only the string literals that read like sentences. Sections
@@ -35,8 +36,8 @@ Building the index (`make sources`, then `make index`):
    wins.
 3. Phone numbers and email addresses are removed. The build fails if any are
    left.
-4. Sections are cut into chunks of up to 160 tokens with 32 tokens of
-   overlap. A chunk never crosses a heading.
+4. Sections are cut into chunks of up to 160 tokens with 16 tokens of
+   overlap when a section has to be split. A chunk never crosses a heading.
 5. Chunks are embedded with all-MiniLM-L6-v2 (384 dimensions, run with ONNX
    Runtime on CPU) and saved to `data/processed/index`. The index is committed,
    so serving never needs the source documents. The build is skipped when the
@@ -86,7 +87,7 @@ data/
   processed/index/    chunks.json, vectors.npy, manifest.json (committed)
 deploy/huggingface/   Space card for a Hugging Face Docker Space
 docs/                 architecture, deployment, site pages text, screenshots
-evaluation/           retrieval_eval.json (34 labeled questions) and results/
+evaluation/           retrieval_eval.json (labeled questions) and results/
 scripts/              download_embedding_model.py, push_to_space.sh, smoke_test.py
 src/
   rag_chatbot/

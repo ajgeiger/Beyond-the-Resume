@@ -3,6 +3,10 @@
 #
 # file is the copy in raw_dir that the build reads. origin is where
 # `make sources` copies it from, relative to origin_root (SOURCE_ROOT overrides it).
+#
+# The origin story is the About Me copy on the portfolio site
+# (portfolio-site/config/AboutCopy.py). After that file changes, run
+# `make sources` and `make index`.
 
 raw_dir = "data/raw"
 origin_root = ".."
@@ -36,50 +40,20 @@ replace = "I am a Lead Applied AI Scientist."
 name = "Resume"
 kind = "pdf"
 file = "resume.pdf"
-origin = "topic-explorer-dashboard/assets/files/Alexander_Geiger_Resume.pdf"
-
-[[sources]]
-name = "Portfolio site README"
-kind = "markdown"
-file = "portfolio_site_readme.md"
-origin = "topic-explorer-dashboard/README.md"
-
-[[sources]]
-name = "Headline Radar README"
-kind = "markdown"
-file = "headline_radar_readme.md"
-origin = "headline-radar/README.md"
+origin = "portfolio-site/assets/files/Alexander_Geiger_Resume.pdf"
 
 [[sources]]
 name = "Portfolio site profile"
 kind = "python"
 file = "portfolio_site_profile.py"
-origin = "topic-explorer-dashboard/config/Profile.py"
+origin = "portfolio-site/config/Profile.py"
 
 [[sources]]
 name = "Portfolio site about section"
 kind = "python"
 file = "portfolio_site_home_copy.py"
-origin = "topic-explorer-dashboard/config/HomeCopy.py"
+origin = "portfolio-site/config/HomeCopy.py"
 assignments = ["ABOUT_PARAGRAPHS"]
-
-[[sources]]
-name = "Portfolio site home page"
-kind = "python"
-file = "portfolio_site_home.py"
-origin = "topic-explorer-dashboard/pages/HomePage.py"
-
-[[sources]]
-name = "Portfolio site projects page"
-kind = "python"
-file = "portfolio_site_projects.py"
-origin = "topic-explorer-dashboard/pages/ProjectsPage.py"
-
-[[sources]]
-name = "Portfolio site project write ups"
-kind = "python"
-file = "portfolio_site_projects_registry.py"
-origin = "topic-explorer-dashboard/portfolio/ProjectRegistry.py"
 
 [[sources]]
 name = "Portfolio site pages"
@@ -88,7 +62,94 @@ file = "portfolio_site_pages.md"
 origin = "rag-chatbot/docs/portfolio_site_pages.md"
 
 [[sources]]
+name = "Beyond the Resume write up"
+kind = "python"
+file = "portfolio_site_chatbot_copy.py"
+origin = "portfolio-site/config/ChatbotCopy.py"
+assignments = ["SUMMARY", "QUESTION", "DATA", "APPROACH", "FINDINGS", "STEPS", "GUARDRAILS", "STACK"]
+
+[[sources]]
+name = "Follow the Freight write up"
+kind = "python"
+file = "portfolio_site_port_copy.py"
+origin = "portfolio-site/config/PortCopy.py"
+assignments = ["SUMMARY", "QUESTION", "DATA"]
+
+[[sources]]
+name = "Port Crew Scheduling write up"
+kind = "python"
+file = "portfolio_site_crew_copy.py"
+origin = "portfolio-site/config/CrewCopy.py"
+assignments = ["SUMMARY", "QUESTION", "DATA", "APPROACH", "REPO_NOTE", "HERO_FRAME"]
+
+[[sources]]
+name = "Find the Cheese write up"
+kind = "python"
+file = "portfolio_site_cheese_copy.py"
+origin = "portfolio-site/config/CheeseCopy.py"
+assignments = ["SUMMARY", "QUESTION", "DATA", "APPROACH", "TALKING_POINTS", "METHOD_LEAD"]
+
+[[sources]]
+name = "Search Algorithms write up"
+kind = "python"
+file = "portfolio_site_search_copy.py"
+origin = "portfolio-site/config/SearchCopy.py"
+assignments = ["SUMMARY", "EXECUTIVE_TAKEAWAY", "QUESTION", "DATA", "APPROACH", "TALKING_POINTS", "QUESTION_BODY", "THANKS"]
+
+[[sources]]
+name = "Ask page copy"
+kind = "python"
+file = "portfolio_site_ask_copy.py"
+origin = "portfolio-site/config/AskCopy.py"
+assignments = ["LEAD", "WELCOME", "METHOD_STEPS"]
+
+[[sources]]
+name = "How I got started"
+kind = "python"
+file = "portfolio_site_about_copy.py"
+origin = "portfolio-site/config/AboutCopy.py"
+assignments = [
+    "HERO_LEAD",
+    "AN_OPEN_DOOR_AT_RIT_PARAGRAPHS",
+    "FROM_THE_COURT_TO_FACTOR_MODELS_PARAGRAPHS",
+    "PLAYING_IN_A_BIGGER_LEAGUE_PARAGRAPHS",
+    "THE_3_00_AM_ALARM_PARAGRAPHS",
+    "MADE_POSSIBLE_PARAGRAPHS",
+    "TIMELINE",
+]
+
+[[sources]]
+name = "Portfolio site README"
+kind = "markdown"
+file = "portfolio_site_readme.md"
+origin = "portfolio-site/README.md"
+
+[[sources]]
+name = "Headline Radar README"
+kind = "markdown"
+file = "headline_radar_readme.md"
+origin = "headline-radar/README.md"
+
+[[sources]]
 name = "Natural gas forecast README"
 kind = "markdown"
 file = "natural_gas_forecast_readme.md"
 origin = "natural-gas-forecasting/README.md"
+
+[[sources]]
+name = "Portfolio site home page"
+kind = "python"
+file = "portfolio_site_home.py"
+origin = "portfolio-site/pages/HomePage.py"
+
+[[sources]]
+name = "Portfolio site projects page"
+kind = "python"
+file = "portfolio_site_projects.py"
+origin = "portfolio-site/pages/ProjectsPage.py"
+
+[[sources]]
+name = "Portfolio site project write ups"
+kind = "python"
+file = "portfolio_site_projects_registry.py"
+origin = "portfolio-site/portfolio/ProjectRegistry.py"

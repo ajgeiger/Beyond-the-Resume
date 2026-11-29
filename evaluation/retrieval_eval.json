@@ -206,6 +206,62 @@
     ]
   },
   {
+    "question": "What is Follow the Freight?",
+    "expected_source": "Portfolio site pages",
+    "expected_sections": [
+      "Follow the Freight"
+    ]
+  },
+  {
+    "question": "How are champions chosen for the port demand forecast?",
+    "expected_source": "Portfolio site pages",
+    "expected_sections": [
+      "Follow the Freight"
+    ]
+  },
+  {
+    "question": "What is the Port Crew Scheduling page?",
+    "expected_source": "Portfolio site pages",
+    "expected_sections": [
+      "Port Crew Scheduling"
+    ]
+  },
+  {
+    "question": "What is Find the Cheese?",
+    "expected_source": "Portfolio site pages",
+    "expected_sections": [
+      "Find the Cheese"
+    ]
+  },
+  {
+    "question": "What search algorithms are shown on the site?",
+    "expected_source": "Portfolio site pages",
+    "expected_sections": [
+      "Search Algorithms"
+    ]
+  },
+  {
+    "question": "How did Alex get into data science?",
+    "expected_source": "How I got started",
+    "expected_sections": [
+      "How I got started"
+    ]
+  },
+  {
+    "question": "Did Alex design his own major at RIT?",
+    "expected_source": "How I got started",
+    "expected_sections": [
+      "How I got started"
+    ]
+  },
+  {
+    "question": "Tell me about Alex's early commute to Buffalo",
+    "expected_source": "How I got started",
+    "expected_sections": [
+      "How I got started"
+    ]
+  },
+  {
     "question": "What is his favorite pizza topping?",
     "expected_source": null,
     "expected_sections": []

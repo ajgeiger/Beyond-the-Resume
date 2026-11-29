@@ -1,5 +1,7 @@
 """Readers, privacy cleaning and token based heading aware chunking."""
 
+from pathlib import Path
+
 import pytest
 
 from rag_chatbot.chunking.HeadingAwareChunker import HeadingAwareChunker
@@ -31,6 +33,55 @@ def test_markdown_keeps_heading_paths_and_skips_nested_setup(tmp_path):
     assert sections[0].paragraphs == ("A topic model for news.",)
     assert sections[1].paragraphs == ("Cards. Purpose: Counts per group.",)
     assert not any("Hidden" in str(item) or "print" in str(item) for item in sections)
+
+
+def test_markdown_drops_html_comments_including_multiline(tmp_path):
+    path = tmp_path / "origin.md"
+    path.write_text(
+        "# How I got started\n\n"
+        "<!--\nA draft note that must not be indexed.\n-->\n\n"
+        "## First steps\n\nI started by writing down what happened on each shift.\n",
+        encoding="utf-8",
+    )
+    sections = MarkdownSource(path, "Story").sections()
+    assert [item.title for item in sections] == ["First steps"]
+    assert sections[0].paragraphs == ("I started by writing down what happened on each shift.",)
+    assert all("draft note" not in paragraph for section in sections for paragraph in section.paragraphs)
+
+
+def test_empty_origin_story_placeholder_adds_no_sections(tmp_path):
+    path = tmp_path / "origin.md"
+    path.write_text(
+        "# How I got started\n\n<!-- Fill this file with the origin story when the text arrives. -->\n",
+        encoding="utf-8",
+    )
+    assert MarkdownSource(path, "How I got started").sections() == []
+
+
+def test_narrative_origin_story_is_chunked_by_heading(tmp_path, model):
+    path = tmp_path / "origin.md"
+    first = "I started by writing down what happened on each shift, then I turned those notes into a short script."
+    second = (
+        "A year later I taught the same method to a teammate, and we used it on a much larger set of notes "
+        "from many more shifts across the week."
+    )
+    path.write_text(
+        f"# How I got started\n\n## First steps\n\n{first}\n\n## What came next\n\n{second}\n",
+        encoding="utf-8",
+    )
+    sections = MarkdownSource(path, "How I got started").sections()
+    assert [item.title for item in sections] == ["First steps", "What came next"]
+    chunker = HeadingAwareChunker(ChunkSettings(160, 16, min_chunk_tokens=8), model.count_tokens)
+    chunks = chunker.chunk(sections)
+    assert [item.section for item in chunks] == ["First steps", "What came next"]
+    assert first in chunks[0].text
+    assert second in chunks[1].text
+    assert all(item.token_count <= 160 for item in chunks)
+
+
+def test_checked_in_origin_story_hook_has_no_indexable_text():
+    path = Path(__file__).resolve().parents[2] / "docs" / "origin_story.md"
+    assert MarkdownSource(path, "How I got started").sections() == []
 
 
 def test_python_reader_ignores_docstrings_and_short_literals(tmp_path):
@@ -73,6 +124,18 @@ def test_python_reader_can_keep_only_named_assignments(tmp_path):
     assert len(sections) == 1
     assert sections[0].title.endswith("About")
     assert sections[0].paragraphs == ("I built the MLOps framework for production models.",)
+
+
+def test_python_reader_keeps_paragraphs_that_end_with_a_closing_quote(tmp_path):
+    path = tmp_path / "about_copy.py"
+    path.write_text(
+        "STORY_PARAGRAPHS = (\n"
+        "    'He later wrote that I completed the work \"diligently, accurately, and efficiently.\"',\n"
+        ")\n",
+        encoding="utf-8",
+    )
+    paragraphs = PythonTextSource(path, "How I got started", ("STORY_PARAGRAPHS",)).sections()[0].paragraphs
+    assert paragraphs == ('He later wrote that I completed the work "diligently, accurately, and efficiently."',)
 
 
 def test_pdf_reader_titles_each_role_on_its_own(tmp_path, monkeypatch):

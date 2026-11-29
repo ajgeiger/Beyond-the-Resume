@@ -168,9 +168,10 @@ class PythonTextSource(AbstractSource):
         """Keep sentences; drop leftover titles, dates and bare skill lists."""
         if len(text.split()) < cls.MIN_WORDS:
             return False
-        if any(text.endswith(ending) for ending in cls.ABBREVIATION_END):
+        clipped = text.rstrip('"' + "'")
+        if any(text.endswith(ending) or clipped.endswith(ending) for ending in cls.ABBREVIATION_END):
             return False
-        return text.endswith(cls.SENTENCE_END)
+        return clipped.endswith(cls.SENTENCE_END)
 
     @staticmethod
     def display_name(name: str) -> str:

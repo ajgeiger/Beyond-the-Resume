@@ -1,33 +1,36 @@
 {
-  "index_version": "289ecec270c6",
+  "index_version": "65e5652d082a",
   "model": "sentence-transformers/all-MiniLM-L6-v2",
-  "chunk_count": 119,
+  "chunk_count": 210,
   "reports": [
     {
       "label": "bm25",
-      "questions": 29,
+      "questions": 37,
       "recall_at_k": {
-        "1": 0.7586,
-        "3": 0.7931,
-        "5": 0.931
+        "1": 0.6486,
+        "3": 0.7568,
+        "5": 0.8649
       },
-      "mrr": 0.8069,
+      "mrr": 0.7194,
       "off_topic_questions": 5,
       "off_topic_empty": 0.6,
       "misses": [
+        "What forecasting models has he put into production?",
+        "Give me a short summary of his background.",
+        "How does the topic model cluster headlines?",
         "How are sentence embeddings pooled from the transformer output?",
         "How was the topic tree made balanced at the top level?"
       ]
     },
     {
       "label": "dense",
-      "questions": 29,
+      "questions": 37,
       "recall_at_k": {
-        "1": 0.5862,
-        "3": 0.7241,
-        "5": 0.7586
+        "1": 0.5676,
+        "3": 0.7568,
+        "5": 0.7838
       },
-      "mrr": 0.658,
+      "mrr": 0.6599,
       "off_topic_questions": 5,
       "off_topic_empty": 0.8,
       "misses": [
@@ -37,21 +40,23 @@
         "What forecasting models has he put into production?",
         "Give me a short summary of his background.",
         "How are sentence embeddings pooled from the transformer output?",
-        "How was the topic tree made balanced at the top level?"
+        "How was the topic tree made balanced at the top level?",
+        "What is Follow the Freight?"
       ]
     },
     {
       "label": "hybrid",
-      "questions": 29,
+      "questions": 37,
       "recall_at_k": {
-        "1": 0.7241,
-        "3": 0.7931,
-        "5": 0.931
+        "1": 0.6216,
+        "3": 0.8108,
+        "5": 0.9189
       },
-      "mrr": 0.7856,
+      "mrr": 0.7315,
       "off_topic_questions": 5,
       "off_topic_empty": 0.6,
       "misses": [
+        "Give me a short summary of his background.",
         "How are sentence embeddings pooled from the transformer output?",
         "How was the topic tree made balanced at the top level?"
       ]
