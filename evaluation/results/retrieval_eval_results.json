@@ -1,7 +1,7 @@
 {
-  "index_version": "68c077e4d5b9",
+  "index_version": "73dae87cb25b",
   "model": "sentence-transformers/all-MiniLM-L6-v2",
-  "chunk_count": 204,
+  "chunk_count": 209,
   "reports": [
     {
       "label": "bm25",
@@ -52,7 +52,7 @@
         "3": 0.8108,
         "5": 0.9189
       },
-      "mrr": 0.7284,
+      "mrr": 0.7315,
       "off_topic_questions": 5,
       "off_topic_empty": 0.6,
       "misses": [
