@@ -110,7 +110,6 @@ file = "portfolio_site_about_copy.py"
 origin = "portfolio-site/config/AboutCopy.py"
 assignments = [
     "HERO_LEAD",
-    "HIGHLIGHTS",
     "OPENING_PARAGRAPHS",
     "PROGRAM_PARAGRAPHS",
     "CRAFT_PARAGRAPHS",

@@ -1,7 +1,7 @@
 {
-  "index_version": "12401ea96921",
+  "index_version": "68c077e4d5b9",
   "model": "sentence-transformers/all-MiniLM-L6-v2",
-  "chunk_count": 205,
+  "chunk_count": 204,
   "reports": [
     {
       "label": "bm25",
@@ -11,7 +11,7 @@
         "3": 0.7568,
         "5": 0.8649
       },
-      "mrr": 0.718,
+      "mrr": 0.7194,
       "off_topic_questions": 5,
       "off_topic_empty": 0.6,
       "misses": [
@@ -50,13 +50,12 @@
       "recall_at_k": {
         "1": 0.6216,
         "3": 0.8108,
-        "5": 0.8919
+        "5": 0.9189
       },
-      "mrr": 0.723,
+      "mrr": 0.7284,
       "off_topic_questions": 5,
       "off_topic_empty": 0.6,
       "misses": [
-        "What forecasting models has he put into production?",
         "Give me a short summary of his background.",
         "How are sentence embeddings pooled from the transformer output?",
         "How was the topic tree made balanced at the top level?"

@@ -1,7 +1,7 @@
 {
-  "index_version": "12401ea96921",
-  "fingerprint": "12401ea969211c3843d2b0a122e3bbdd9a88dc32fe01890baf732c8f1da7bc1c",
-  "documents_hash": "9c114de73f5b701ba2f5c2ecb42269caf3789f6575eab0a17fced4a0f61caa77",
+  "index_version": "68c077e4d5b9",
+  "fingerprint": "68c077e4d5b9b72fac574fd1bcc08a30456a943263e7e0970a537de0f443e6bb",
+  "documents_hash": "b607f31446b2a1290e6dd410d56752c0ecbea243f56dee9bbb57b37a56a4c503",
   "documents": [
     {
       "name": "Resume",
@@ -56,7 +56,7 @@
     {
       "name": "How I got started",
       "path": "portfolio_site_about_copy.py",
-      "sha256": "c44a09bbca4ccc8d01935f937e99ed574941d1aef0859c95ba2a84006aa6321c"
+      "sha256": "d4105cc5e3d17c251e6796f7db41950687a1212a5e593da052019f9bd09daff6"
     },
     {
       "name": "Portfolio site README",
@@ -97,9 +97,9 @@
     "min_chunk_tokens": 8,
     "duplicate_overlap": 0.8
   },
-  "chunk_count": 205,
+  "chunk_count": 204,
   "pipeline_version": "5",
-  "built_at": "2026-11-29T13:50:32Z",
+  "built_at": "2026-11-29T13:54:37Z",
   "source_counts": {
     "Resume": 22,
     "Portfolio site about section": 2,
@@ -110,7 +110,7 @@
     "Find the Cheese write up": 6,
     "Search Algorithms write up": 12,
     "Ask page copy": 3,
-    "How I got started": 12,
+    "How I got started": 11,
     "Portfolio site README": 59,
     "Headline Radar README": 12,
     "Natural gas forecast README": 44,
