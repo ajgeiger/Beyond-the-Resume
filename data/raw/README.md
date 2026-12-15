@@ -6,7 +6,7 @@ not committed. Only this README is tracked.
 
 | File | Copied from |
 | --- | --- |
-| resume.pdf | portfolio-site/assets/files/Alexander_Geiger_Resume.pdf |
+| resume.pdf | portfolio-site/assets/files/Alex_Geiger_Resume.pdf |
 | portfolio_site_profile.py | portfolio-site/config/Profile.py |
 | portfolio_site_home_copy.py | portfolio-site/config/HomeCopy.py |
 | portfolio_site_pages.md | rag-chatbot/docs/portfolio_site_pages.md |
