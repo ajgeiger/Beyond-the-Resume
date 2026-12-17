@@ -40,7 +40,7 @@ replace = "I am a Lead Applied AI Scientist."
 name = "Resume"
 kind = "pdf"
 file = "resume.pdf"
-origin = "portfolio-site/assets/files/Alexander_Geiger_Resume.pdf"
+origin = "portfolio-site/assets/files/Alex_Geiger_Resume.pdf"
 
 [[sources]]
 name = "Portfolio site profile"

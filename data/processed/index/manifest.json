@@ -1,12 +1,12 @@
 {
-  "index_version": "88afb9fa9be8",
-  "fingerprint": "88afb9fa9be84116ef8cbd20256ba2e6ca32148927d1fc09f0aa1207edb20733",
-  "documents_hash": "46f99e61edae072665f63b829f59fffee7de0544767bab517b21148ce7d02ab0",
+  "index_version": "c90dc71188fc",
+  "fingerprint": "c90dc71188fc08988df612dda94cf099442abe32fe61c4398e57166b6345daa4",
+  "documents_hash": "e4b618a8da32b35d310fe5115f7d42e4d5b468b45c1ec09eb992f267964fb917",
   "documents": [
     {
       "name": "Resume",
       "path": "resume.pdf",
-      "sha256": "738ce33ecc8404cf9495d292c12b21f2ca1714460a122ceeaef4ac3b3851f567"
+      "sha256": "f7cf4978b39cf6a5730a8cfdb90159a7eff7eaf0523996236439c0322fe32925"
     },
     {
       "name": "Portfolio site profile",
@@ -97,11 +97,11 @@
     "min_chunk_tokens": 8,
     "duplicate_overlap": 0.8
   },
-  "chunk_count": 210,
+  "chunk_count": 211,
   "pipeline_version": "5",
-  "built_at": "2026-11-29T17:30:39Z",
+  "built_at": "2026-12-15T13:04:37Z",
   "source_counts": {
-    "Resume": 22,
+    "Resume": 23,
     "Portfolio site about section": 2,
     "Portfolio site pages": 14,
     "Beyond the Resume write up": 6,
